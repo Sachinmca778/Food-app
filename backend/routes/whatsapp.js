@@ -275,7 +275,7 @@ router.post('/webhook', async (req, res) => {
 /**
  * Simulator Endpoint for Local & Web UI Testing
  * POST /api/whatsapp/simulate
- * Body: { phone: "9310378572", message: "Hi", restaurantPhone: "919999999999" }
+ * Body: { phone: "9999999999", message: "Hi", restaurantPhone: "919999999999" }
  */
 router.post('/simulate', async (req, res) => {
   try {

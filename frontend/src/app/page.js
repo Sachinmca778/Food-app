@@ -427,27 +427,27 @@ export default function HomePage() {
 
             {/* 60s Video Tour Link Pill — hidden for now */}
             {false && (
-            <div style={{ marginBottom: 20 }}>
-              <Link
-                href="/video"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: 6,
-                  background: '#F8FAFC',
-                  border: '1px solid #E2E8F0',
-                  padding: '6px 14px',
-                  borderRadius: 20,
-                  fontSize: 12,
-                  fontWeight: 700,
-                  color: '#334155',
-                  textDecoration: 'none'
-                }}
-              >
-                <span>🎬</span>
-                <span>Watch 60-Second Video Tour (Hindi Narration) ➔</span>
-              </Link>
-            </div>
+              <div style={{ marginBottom: 20 }}>
+                <Link
+                  href="/video"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: 6,
+                    background: '#F8FAFC',
+                    border: '1px solid #E2E8F0',
+                    padding: '6px 14px',
+                    borderRadius: 20,
+                    fontSize: 12,
+                    fontWeight: 700,
+                    color: '#334155',
+                    textDecoration: 'none'
+                  }}
+                >
+                  <span>🎬</span>
+                  <span>Watch 60-Second Video Tour (Hindi Narration) ➔</span>
+                </Link>
+              </div>
             )}
 
             {/* Value Checkmarks */}
@@ -1859,7 +1859,7 @@ export default function HomePage() {
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: 13 }}>
               <a href={salesWhatsAppUrl} target="_blank" rel="noopener noreferrer" style={{ color: '#16A34A', fontWeight: 800, textDecoration: 'none' }}>
-                💬 +91 93103 78572 (Demo Hotline)
+                💬 +91 99999 99999 (Demo Hotline)
               </a>
               <div>📧 sales@directdine.in</div>
               <div>⏱️ 24/7 Merchant WhatsApp Desk</div>
@@ -1962,7 +1962,7 @@ export default function HomePage() {
                   <input
                     type="tel"
                     required
-                    placeholder="10-digit number e.g. 9310378572"
+                    placeholder="10-digit number e.g. 9999999999"
                     value={onboardData.phone}
                     onChange={(e) => setOnboardData({ ...onboardData, phone: e.target.value })}
                     className="input-field"

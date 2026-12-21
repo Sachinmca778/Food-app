@@ -127,9 +127,9 @@ In Meta Developer Portal:
 You can also trigger bot responses or test live sending directly from terminal:
 ```bash
 # Test Bot intelligence locally:
-node backend/scripts/test-whatsapp.js bot "Hi" 9310378572
-node backend/scripts/test-whatsapp.js bot "biryani" 9310378572
-node backend/scripts/test-whatsapp.js bot "3" 9310378572
+node backend/scripts/test-whatsapp.js bot "Hi" 9999999999
+node backend/scripts/test-whatsapp.js bot "biryani" 9999999999
+node backend/scripts/test-whatsapp.js bot "3" 9999999999
 
 # Test Live Message dispatch to your real phone number:
 node backend/scripts/test-whatsapp.js live 9198XXXXXXXX "Hello! DirectDine Bot test message."

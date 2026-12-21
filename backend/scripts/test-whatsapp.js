@@ -4,10 +4,10 @@
  * 
  * Usage:
  *   1. Test Bot response locally:
- *      node scripts/test-whatsapp.js bot "Hi" 9310378572
- *      node scripts/test-whatsapp.js bot "biryani" 9310378572
- *      node scripts/test-whatsapp.js bot "1" 9310378572
- *      node scripts/test-whatsapp.js bot "3" 9310378572
+ *      node scripts/test-whatsapp.js bot "Hi" 9999999999
+ *      node scripts/test-whatsapp.js bot "biryani" 9999999999
+ *      node scripts/test-whatsapp.js bot "1" 9999999999
+ *      node scripts/test-whatsapp.js bot "3" 9999999999
  * 
  *   2. Test Live Meta Message to a real phone number:
  *      node scripts/test-whatsapp.js live 919999999999 "Hello from DirectDine Bot!"
@@ -18,7 +18,7 @@ const { query } = require('../db/pool');
 
 const mode = process.argv[2] || 'bot';
 const arg1 = process.argv[3] || 'Hi';
-const arg2 = process.argv[4] || '9310378572';
+const arg2 = process.argv[4] || '9999999999';
 
 async function run() {
   console.log('\n======================================================');
@@ -28,7 +28,7 @@ async function run() {
 
   if (mode === 'live') {
     const targetPhone = arg1;
-    const customText = arg2 === '9310378572' ? 'Hello from DirectDine Bot! Your WhatsApp integration is working.' : arg2;
+    const customText = arg2 === '9999999999' ? 'Hello from DirectDine Bot! Your WhatsApp integration is working.' : arg2;
     console.log(`📡 Sending test message to: ${targetPhone}`);
     console.log(`💬 Message: "${customText}"\n`);
 

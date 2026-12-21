@@ -6,7 +6,7 @@
  * 3. Customer Authentication & Portal Protection
  * 4. Password Security (Cryptographic Bcrypt)
  */
-const http = require('http'); 
+const http = require('http');
 
 function apiCall({ method = 'GET', path, body, token }) {
   return new Promise((resolve, reject) => {
@@ -58,7 +58,7 @@ async function runAuthAudit() {
   // TEST SUITE 1: SUPER ADMIN PRIVILEGES & AUTH
   // ----------------------------------------------------
   console.log('--- 1. Testing Super Admin Access ---');
-  
+
   // 1.1 Correct Login
   const adminLogin = await apiCall({
     method: 'POST',
@@ -104,7 +104,7 @@ async function runAuthAudit() {
   const partnerLogin = await apiCall({
     method: 'POST',
     path: '/dashboard/login',
-    body: { phone: '9310378572', password: 'spice123' }
+    body: { phone: '9999999999', password: 'spice123' }
   });
   assert(partnerLogin.status === 200 && partnerLogin.data.token && partnerLogin.data.user?.role === 'owner',
     'Partner login returns JWT with role=owner');
@@ -115,7 +115,7 @@ async function runAuthAudit() {
   const partnerBadPass = await apiCall({
     method: 'POST',
     path: '/dashboard/login',
-    body: { phone: '9310378572', password: 'wrongPassword123' }
+    body: { phone: '9999999999', password: 'wrongPassword123' }
   });
   assert(partnerBadPass.status === 401, 'Partner bad password rejected with 401 Unauthorized');
 

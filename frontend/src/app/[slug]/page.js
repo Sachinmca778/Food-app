@@ -1621,7 +1621,7 @@ function MenuContent() {
           <div style={{ fontSize: 12, color: '#64748B', display: 'flex', gap: 12, marginTop: 4, flexWrap: 'wrap' }}>
             <span>🕒 Open Daily: 11:00 AM – 11:30 PM</span>
             <span>•</span>
-            <span>📞 Direct Kitchen: {restaurant.phone || '+91 93103 78572'}</span>
+            <span>📞 Direct Kitchen: {restaurant.phone || '+91 99999 99999'}</span>
           </div>
         </div>
 

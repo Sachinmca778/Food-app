@@ -669,7 +669,7 @@ export default function NonStopVideoStudio() {
 
                         {/* Phone & OTP */}
                         <div style={{ background: '#EFF6FF', border: '1px solid #BFDBFE', padding: 8, borderRadius: 8, fontSize: 11, color: '#1E40AF', marginBottom: 10 }}>
-                          📱 Verified Customer: <strong>+91 93103 78572</strong> (Instant OTP Verified)
+                          📱 Verified Customer: <strong>+91 99999 99999</strong> (Instant OTP Verified)
                         </div>
 
                         {/* 1-Tap UPI */}
@@ -857,7 +857,7 @@ export default function NonStopVideoStudio() {
                               textDecoration: 'none'
                             }}
                           >
-                            💬 WhatsApp for Live Demo: +91 93103 78572
+                            💬 WhatsApp for Live Demo: +91 99999 99999
                           </a>
                         </div>
                       </div>
