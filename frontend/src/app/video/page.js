@@ -793,7 +793,7 @@ export default function NonStopVideoStudio() {
                           <strong>Order Confirmed! 🍛🎉</strong><br />
                           Hi Rahul, your delicious meal is being prepared!<br />
                           ⏱️ <strong>Ready in:</strong> 25 minutes<br />
-                          🛵 <strong>Rider:</strong> Ramesh Kumar (+91 9310378572)<br />
+                          🛵 <strong>Rider:</strong> Ramesh Kumar (+91 9999999999)<br />
                           🔗 <span style={{ color: '#53BDEB', textDecoration: 'underline' }}>Track Order: directdine.in/track/ord_1042</span>
                         </div>
 
