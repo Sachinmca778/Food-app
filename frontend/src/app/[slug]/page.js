@@ -232,7 +232,7 @@ function MenuContent() {
         })
       });
       if (res.success) {
-        try { confetti(); } catch (e) {}
+        try { confetti(); } catch (e) { }
         setOccasionCouponCode(res.couponCode || 'VIPBIRTHDAY15');
         setOccasionSuccessMsg(res.message || 'Occasion saved! 15% VIP Coupon code is VIPBIRTHDAY15.');
       } else {
@@ -302,7 +302,7 @@ function MenuContent() {
   // 1-Tap WhatsApp Direct Ordering Generator
   const buildWhatsAppOrderLink = () => {
     if (!restaurant) return '#';
-    const restPhone = (restaurant.phone || '919310378572').replace(/\D/g, '');
+    const restPhone = (restaurant.phone || '919999999999').replace(/\D/g, '');
     if (cart.length === 0) {
       return `https://wa.me/${restPhone}?text=${encodeURIComponent(`Hi ${restaurant.name}! 👋 I am browsing your menu and would like to place a direct order.`)}`;
     }
@@ -364,31 +364,31 @@ function MenuContent() {
 
   return (
     <div style={{ paddingBottom: itemCount > 0 ? 120 : 60, maxWidth: 1040, margin: '0 auto' }}>
-      
+
       {/* Restaurant Header */
-<div style={{ textAlign: 'center', marginBottom: '24px' }}>
-  <h1 style={{ margin: '16px 0 8px' }}>{restaurant?.name}</h1>
-  {restaurant?.logo_url && (
-    <img src={restaurant.logo_url} alt={`${restaurant?.name} logo`} style={{ maxWidth: '120px', borderRadius: '8px', marginBottom: '8px' }} />
-  )}
-  <p>{restaurant?.description}</p>
-  <a
-    href={`https://wa.me/${(restaurant?.phone || '').replace(/\D/g, '')}?text=${encodeURIComponent('Hi, I would like to order from your restaurant')}`}
-    target="_blank"
-    rel="noopener noreferrer"
-    style={{
-      display: 'inline-block',
-      marginTop: '12px',
-      padding: '10px 20px',
-      background: 'var(--primary)',
-      color: '#FFF',
-      borderRadius: '4px',
-      textDecoration: 'none'
-    }}
-  >
-    Order via WhatsApp
-  </a>
-</div>
+        <div style={{ textAlign: 'center', marginBottom: '24px' }}>
+          <h1 style={{ margin: '16px 0 8px' }}>{restaurant?.name}</h1>
+          {restaurant?.logo_url && (
+            <img src={restaurant.logo_url} alt={`${restaurant?.name} logo`} style={{ maxWidth: '120px', borderRadius: '8px', marginBottom: '8px' }} />
+          )}
+          <p>{restaurant?.description}</p>
+          <a
+            href={`https://wa.me/${(restaurant?.phone || '').replace(/\D/g, '')}?text=${encodeURIComponent('Hi, I would like to order from your restaurant')}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-block',
+              marginTop: '12px',
+              padding: '10px 20px',
+              background: 'var(--primary)',
+              color: '#FFF',
+              borderRadius: '4px',
+              textDecoration: 'none'
+            }}
+          >
+            Order via WhatsApp
+          </a>
+        </div>
 
 /* 1. TOP LUXURY ANNOUNCEMENT TICKER */}
       <div style={{
@@ -1402,17 +1402,17 @@ function MenuContent() {
                           border: '1px solid #ECEEF2',
                           overflow: 'hidden'
                         }}>
-                          <img 
-                            src={getFoodImageUrl(item)} 
-                            alt={item.name} 
+                          <img
+                            src={getFoodImageUrl(item)}
+                            alt={item.name}
                             loading="lazy"
                             onError={(e) => {
                               e.target.onerror = null;
-                              e.target.src = item.veg_type === 'veg' 
+                              e.target.src = item.veg_type === 'veg'
                                 ? 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop&q=80'
                                 : 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&auto=format&fit=crop&q=80';
                             }}
-                            style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
+                            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                           />
                         </div>
 
@@ -1649,7 +1649,7 @@ function MenuContent() {
           </a>
 
           <a
-            href={`tel:${restaurant.phone || '+919310378572'}`}
+            href={`tel:${restaurant.phone || '+919999999999'}`}
             style={{
               background: '#FFFFFF',
               color: '#0F172A',
@@ -1866,69 +1866,69 @@ function MenuContent() {
               customizingItem.name.toLowerCase().includes('dessert') ||
               customizingItem.name.toLowerCase().includes('bakery') ||
               customizingItem.name.toLowerCase().includes('pizza')) && (
-              <div
-                style={{
-                  background: '#FFFBEB',
-                  border: '1.5px solid #FDE68A',
-                  borderRadius: 12,
-                  padding: '14px 16px',
-                  marginBottom: 18
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
-                  <span style={{ fontSize: 18 }}>🎂</span>
-                  <h4 style={{ fontSize: 13, fontWeight: 800, color: '#92400E', margin: 0 }}>
-                    Bakery Customization & Message
-                  </h4>
-                </div>
-
                 <div
                   style={{
-                    fontSize: 11.5,
-                    color: '#B45309',
-                    background: 'rgba(255,255,255,0.7)',
-                    padding: '5px 10px',
-                    borderRadius: 6,
-                    marginBottom: 10,
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 5
+                    background: '#FFFBEB',
+                    border: '1.5px solid #FDE68A',
+                    borderRadius: 12,
+                    padding: '14px 16px',
+                    marginBottom: 18
                   }}
                 >
-                  <span>⚖️</span>
-                  <span><strong>Servings Guide:</strong> 0.5 Kg serves 4–6 guests • 1.0 Kg serves 8–12 guests</span>
-                </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
+                    <span style={{ fontSize: 18 }}>🎂</span>
+                    <h4 style={{ fontSize: 13, fontWeight: 800, color: '#92400E', margin: 0 }}>
+                      Bakery Customization & Message
+                    </h4>
+                  </div>
 
-                <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#92400E', marginBottom: 4 }}>
-                  Message on Cake / Ribbon (Max 35 chars):
-                </label>
-                <input
-                  type="text"
-                  placeholder="e.g. Happy Birthday Priya! 🎂"
-                  maxLength={35}
-                  value={cakeMessage}
-                  onChange={(e) => setCakeMessage(e.target.value)}
-                  className="input-field"
-                  style={{
-                    fontSize: 13,
-                    padding: '9px 12px',
-                    borderColor: '#FCD34D',
-                    background: '#FFFFFF',
-                    marginBottom: 10
-                  }}
-                />
+                  <div
+                    style={{
+                      fontSize: 11.5,
+                      color: '#B45309',
+                      background: 'rgba(255,255,255,0.7)',
+                      padding: '5px 10px',
+                      borderRadius: 6,
+                      marginBottom: 10,
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 5
+                    }}
+                  >
+                    <span>⚖️</span>
+                    <span><strong>Servings Guide:</strong> 0.5 Kg serves 4–6 guests • 1.0 Kg serves 8–12 guests</span>
+                  </div>
 
-                <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer', fontSize: 12, color: '#78350F', fontWeight: 600 }}>
+                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#92400E', marginBottom: 4 }}>
+                    Message on Cake / Ribbon (Max 35 chars):
+                  </label>
                   <input
-                    type="checkbox"
-                    checked={includeCutlery}
-                    onChange={(e) => setIncludeCutlery(e.target.checked)}
-                    style={{ width: 16, height: 16, accentColor: '#D97706', cursor: 'pointer' }}
+                    type="text"
+                    placeholder="e.g. Happy Birthday Priya! 🎂"
+                    maxLength={35}
+                    value={cakeMessage}
+                    onChange={(e) => setCakeMessage(e.target.value)}
+                    className="input-field"
+                    style={{
+                      fontSize: 13,
+                      padding: '9px 12px',
+                      borderColor: '#FCD34D',
+                      background: '#FFFFFF',
+                      marginBottom: 10
+                    }}
                   />
-                  <span>Include complimentary birthday candle & wooden knife (Free)</span>
-                </label>
-              </div>
-            )}
+
+                  <label style={{ display: 'flex', alignItems: 'center', gap: 8, cursor: 'pointer', fontSize: 12, color: '#78350F', fontWeight: 600 }}>
+                    <input
+                      type="checkbox"
+                      checked={includeCutlery}
+                      onChange={(e) => setIncludeCutlery(e.target.checked)}
+                      style={{ width: 16, height: 16, accentColor: '#D97706', cursor: 'pointer' }}
+                    />
+                    <span>Include complimentary birthday candle & wooden knife (Free)</span>
+                  </label>
+                </div>
+              )}
 
             {/* SPECIAL INSTRUCTIONS */}
             <div style={{ marginBottom: 22 }}>
@@ -2506,7 +2506,7 @@ function MenuContent() {
 
                 <div style={{ display: 'flex', gap: 10 }}>
                   <a
-                    href={`https://wa.me/${(restaurant?.phone || '919310378572').replace(/\D/g, '')}?text=${encodeURIComponent(
+                    href={`https://wa.me/${(restaurant?.phone || '919999999999').replace(/\D/g, '')}?text=${encodeURIComponent(
                       `👋 Hi ${restaurant?.name || 'DirectDine'}! I am inquiring about a bulk catering order for a ${bulkEventType} on ${bulkDate || 'upcoming date'} for ~${bulkGuestCount}. My name is ${bulkName || 'Guest'} (${bulkPhone}). Details: ${bulkNotes || 'Please share customized package rates'}.`
                     )}`}
                     target="_blank"
@@ -2804,7 +2804,7 @@ function MenuContent() {
 
       {/* 19. FLOATING WHATSAPP CHEF / BAKER LIVE HELP (CRUSTO BAKERS FEATURE) */}
       <a
-        href={`https://wa.me/${(restaurant.phone || '919310378572').replace(/\D/g, '')}?text=${encodeURIComponent(
+        href={`https://wa.me/${(restaurant.phone || '919999999999').replace(/\D/g, '')}?text=${encodeURIComponent(
           `Hi ${restaurant.name}! 👋 I am browsing your menu on DirectDine. I have a query regarding a custom cake or party order.`
         )}`}
         target="_blank"

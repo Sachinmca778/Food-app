@@ -102,7 +102,7 @@ function CartContent() {
             setRestaurantInfo(res.restaurant);
           }
         })
-        .catch(() => {});
+        .catch(() => { });
     }
   }, [slug, restaurant, setRestaurantInfo]);
 
@@ -336,7 +336,7 @@ function CartContent() {
           // Cash on Delivery — Direct Confirmation
           try {
             confetti({ particleCount: 80, spread: 60, origin: { y: 0.6 } });
-          } catch (e) {}
+          } catch (e) { }
           clearCart();
           setTimeout(() => {
             router.push(`/track/${res.order.public_token}`);
@@ -357,7 +357,7 @@ function CartContent() {
       navigator.clipboard.writeText(id);
       setCopiedUpi(true);
       setTimeout(() => setCopiedUpi(false), 2000);
-    } catch (e) {}
+    } catch (e) { }
   };
 
   const handleConfirmUpiPayment = async () => {
@@ -374,7 +374,7 @@ function CartContent() {
       });
       try {
         confetti({ particleCount: 90, spread: 70, origin: { y: 0.6 } });
-      } catch (e) {}
+      } catch (e) { }
       clearCart();
       router.push(`/track/${upiPaymentModal.order.public_token}`);
     } catch (err) {
@@ -420,7 +420,7 @@ function CartContent() {
       });
       try {
         confetti({ particleCount: 100, spread: 70, origin: { y: 0.6 } });
-      } catch (e) {}
+      } catch (e) { }
       clearCart();
       setTimeout(() => {
         router.push(`/track/${cardPaymentModal.order.public_token}`);
@@ -1569,20 +1569,20 @@ function CartContent() {
         {submitting
           ? 'Connecting to Secure Payment...'
           : isBelowMinOrder
-          ? `Add ₹${amountNeededForMinOrder.toFixed(0)} more (Min Order ₹${(minOrderPaise / 100).toFixed(0)})`
-          : !isLoggedIn
-          ? `🔒 Verify Mobile to Place Order (₹${(grandTotalPaise / 100).toFixed(2)}) ➔`
-          : paymentMethod === 'upi'
-          ? `Proceed to Pay ₹${(grandTotalPaise / 100).toFixed(2)} via UPI ➔`
-          : paymentMethod === 'card'
-          ? `Proceed to Pay ₹${(grandTotalPaise / 100).toFixed(2)} via Card ➔`
-          : `Confirm Order with Cash on Delivery (₹${(grandTotalPaise / 100).toFixed(2)}) ➔`}
+            ? `Add ₹${amountNeededForMinOrder.toFixed(0)} more (Min Order ₹${(minOrderPaise / 100).toFixed(0)})`
+            : !isLoggedIn
+              ? `🔒 Verify Mobile to Place Order (₹${(grandTotalPaise / 100).toFixed(2)}) ➔`
+              : paymentMethod === 'upi'
+                ? `Proceed to Pay ₹${(grandTotalPaise / 100).toFixed(2)} via UPI ➔`
+                : paymentMethod === 'card'
+                  ? `Proceed to Pay ₹${(grandTotalPaise / 100).toFixed(2)} via Card ➔`
+                  : `Confirm Order with Cash on Delivery (₹${(grandTotalPaise / 100).toFixed(2)}) ➔`}
       </button>
 
       {/* 1-TAP DIRECT WHATSAPP ORDER OPTION */}
       <div style={{ marginTop: 12, textAlign: 'center' }}>
         <a
-          href={`https://wa.me/${restaurant?.phone || '919310378572'}?text=${encodeURIComponent(
+          href={`https://wa.me/${restaurant?.phone || '919999999999'}?text=${encodeURIComponent(
             `👋 Hi ${restaurant?.name || 'Restaurant'}!\nI'd like to place a direct order:\n\n${cart.map(i => `• ${i.quantity}x ${i.name} ${i.variantName ? `(${i.variantName})` : ''} - ₹${((i.unitPricePaise * i.quantity) / 100).toFixed(0)}`).join('\n')}\n\n💰 Total: ₹${(grandTotalPaise / 100).toFixed(0)}\n📍 Mode: ${orderType === 'dine_in' ? `Dine-In (Table ${tableNo || '1'})` : orderType === 'pickup' ? 'Takeaway Pickup' : `Delivery to: ${addressLine || 'Address'}`}\n📞 Customer: ${customerName || 'Guest'} (${customerPhone || ''})\n\nPlease confirm my order!`
           )}`}
           target="_blank"

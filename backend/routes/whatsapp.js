@@ -238,7 +238,7 @@ router.post('/webhook', async (req, res) => {
                 await query(
                   `UPDATE whatsapp_messages SET status = $1 WHERE wa_message_id = $2`,
                   [newStatus, waMsgId]
-                ).catch(() => {});
+                ).catch(() => { });
               }
             }
 
@@ -301,13 +301,13 @@ router.post('/simulate', async (req, res) => {
 /**
  * Send Live Test WhatsApp Message
  * POST /api/whatsapp/test-send
- * Body: { phone: "919310378572", message: "Optional custom message" }
+ * Body: { phone: "919999999999", message: "Optional custom message" }
  */
 router.post('/test-send', async (req, res) => {
   try {
     const { phone, message } = req.body;
     if (!phone) {
-      return res.status(400).json({ error: 'phone number is required (e.g. 919310378572)' });
+      return res.status(400).json({ error: 'phone number is required (e.g. 919999999999)' });
     }
 
     const { rows: [restaurant] } = await query(

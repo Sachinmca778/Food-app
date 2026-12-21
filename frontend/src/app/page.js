@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { fetchAPI } from '@/lib/api';
 
 export default function HomePage() {
-    // Free trial modal state
+  // Free trial modal state
   const [trialModalOpen, setTrialModalOpen] = useState(false);
   const [trialData, setTrialData] = useState({ businessName: '', phone: '', city: '', email: '' });
   const [trialLoading, setTrialLoading] = useState(false);
@@ -151,13 +151,13 @@ export default function HomePage() {
     }
   ];
 
-  const salesWhatsAppUrl = `https://wa.me/919310378572?text=${encodeURIComponent(
+  const salesWhatsAppUrl = `https://wa.me/919999999999?text=${encodeURIComponent(
     'Hello DirectDine Team! I own a restaurant/cloud kitchen and want a live 10-minute demo of DirectDine 0% commission system.'
   )}`;
 
   return (
     <div style={{ maxWidth: 1180, margin: '0 auto', padding: '16px 16px 80px' }}>
-      
+
       {/* 1. TOP B2B SAAS NAVBAR */}
       <nav style={{
         background: '#FFFFFF',
@@ -425,7 +425,8 @@ export default function HomePage() {
               </a>
             </div>
 
-            {/* 60s Video Tour Link Pill */}
+            {/* 60s Video Tour Link Pill — hidden for now */}
+            {false && (
             <div style={{ marginBottom: 20 }}>
               <Link
                 href="/video"
@@ -447,6 +448,7 @@ export default function HomePage() {
                 <span>Watch 60-Second Video Tour (Hindi Narration) ➔</span>
               </Link>
             </div>
+            )}
 
             {/* Value Checkmarks */}
             <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', fontSize: 12.5, fontWeight: 700, color: '#6B7280' }}>

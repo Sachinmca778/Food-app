@@ -27,7 +27,7 @@ const adminRoutes = require('./routes/admin');
 const tenantRoutes = require('./routes/tenants');
 const ratingRoutes = require('./routes/ratings');
 const qrRoutes = require('./routes/qr');
-const whatsappRoutes = require('./routes/whatsapp');
+const scannerRoutes = require('./routes/scanners');
 
 const app = express();
 const server = http.createServer(app);
@@ -111,8 +111,8 @@ async function autoInitDatabase() {
 
     // Ensure restaurant and staff credentials reflect current official number (+91 93103 78572)
     try {
-      await query(`UPDATE restaurants SET phone = '+919310378572' WHERE phone = '+919876543210' OR phone = '9876543210'`);
-      await query(`UPDATE staff_users SET phone = '+919310378572' WHERE phone = '+919876543210' OR phone = '9876543210'`);
+      await query(`UPDATE restaurants SET phone = '+919999999999' WHERE phone = '+919876543210' OR phone = '9876543210'`);
+      await query(`UPDATE staff_users SET phone = '+919999999999' WHERE phone = '+919876543210' OR phone = '9876543210'`);
     } catch (_) {}
   } catch (err) {
     // Silent notice in case schema check differs across engines

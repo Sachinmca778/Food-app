@@ -10,7 +10,7 @@
  *      node scripts/test-whatsapp.js bot "3" 9310378572
  * 
  *   2. Test Live Meta Message to a real phone number:
- *      node scripts/test-whatsapp.js live 919310378572 "Hello from DirectDine Bot!"
+ *      node scripts/test-whatsapp.js live 919999999999 "Hello from DirectDine Bot!"
  */
 require('dotenv').config();
 const { sendMessage, isLiveMode } = require('../services/whatsappService');

@@ -31,7 +31,7 @@ export default function ExplorePage() {
           setDbRestaurants(res.restaurants);
         }
       })
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   const fallbackRestaurants = [
@@ -47,7 +47,7 @@ export default function ExplorePage() {
       locality: 'Bandra West, Mumbai',
       savingsText: 'Save ₹85 vs Aggregators',
       tags: ['biryani', 'north_indian', 'healthy'],
-      phone: '919310378572'
+      phone: '919999999999'
     },
     {
       id: 'chai-and-bites',
@@ -61,7 +61,7 @@ export default function ExplorePage() {
       locality: 'Fort, Mumbai',
       savingsText: 'Save ₹45 vs Aggregators',
       tags: ['beverages', 'fast_food', 'desserts'],
-      phone: '919310378572'
+      phone: '919999999999'
     }
   ];
 
@@ -77,7 +77,7 @@ export default function ExplorePage() {
     locality: `${r.address_line || 'Bandra West'}, ${r.city || 'Mumbai'}`,
     savingsText: 'Save ₹80 vs Aggregators',
     tags: ['biryani', 'north_indian', 'healthy'],
-    phone: r.phone || '919310378572'
+    phone: r.phone || '919999999999'
   })) : fallbackRestaurants;
 
   const filteredRestaurants = restaurants.filter(r => {

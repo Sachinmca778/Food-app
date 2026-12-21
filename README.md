@@ -20,7 +20,7 @@ Zero-commission direct food ordering infrastructure built with **Node.js, Expres
 ## 🔑 Demo Credentials
 
 ### 1. Restaurant Owner Dashboard (`/dashboard`)
-- **Phone:** `+919310378572`
+- **Phone:** `+919999999999`
 - **Password:** `spice123`
 - **Restaurant:** Spice Garden
 

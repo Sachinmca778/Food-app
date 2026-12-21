@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 
 export default function DemoPage() {
-  const salesWhatsAppUrl = `https://wa.me/919310378572?text=${encodeURIComponent(
+  const salesWhatsAppUrl = `https://wa.me/919999999999?text=${encodeURIComponent(
     'Hello DirectDine Team! I would like to book a 1-on-1 guided live demo of the DirectDine restaurant platform.'
   )}`;
 
@@ -230,7 +230,8 @@ export default function DemoPage() {
         </div>
       </div>
 
-      {/* 60s Video Tour Strip */}
+      {/* 60s Video Tour Strip — hidden for now */}
+      {false && (
       <div style={{
         background: '#FFFFFF',
         borderRadius: 20,
@@ -282,6 +283,7 @@ export default function DemoPage() {
           Watch Video Tour ➔
         </Link>
       </div>
+      )}
 
       {/* Need Guided Assistance Box */}
       <div style={{
