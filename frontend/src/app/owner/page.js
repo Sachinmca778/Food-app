@@ -70,9 +70,6 @@ export default function OwnerDashboard() {
     }
   };
 
-    alert('Upgrade flow not yet implemented.');
-  };
-
   if (loading) {
     return (
       <div style={{ textAlign: 'center', padding: '80px 0' }}>
